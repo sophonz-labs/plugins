@@ -1,0 +1,16 @@
+{
+  "metadata": {
+    "description": "st for coding agents: its guides, and handing work to other coding agents in tmux"
+  },
+  "name": "sophonz",
+  "owner": {
+    "name": "INOBS Inc."
+  },
+  "plugins": [
+    {
+      "description": "Use st from a coding agent, and delegate work to other coding agents in tmux",
+      "name": "sophonz",
+      "source": "./sophonz"
+    }
+  ]
+}
