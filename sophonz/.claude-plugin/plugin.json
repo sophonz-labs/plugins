@@ -4,5 +4,5 @@
   },
   "description": "Use st from a coding agent, and delegate work to other coding agents in tmux and watch it as a graph",
   "name": "sophonz",
-  "version": "0.5.22"
+  "version": "0.5.32"
 }
